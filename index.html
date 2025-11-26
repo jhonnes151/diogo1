@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Site Sobre Cachorros</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-color: #f7f7f7;
+        }
+        header {
+            background-color: #f4a261;
+            padding: 20px;
+            text-align: center;
+            color: #fff;
+        }
+        main {
+            padding: 20px;
+            margin: 20px auto;
+            width: 80%;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+            /* main flutuante */
+            position: relative;
+            z-index: 2;
+        }
+        #anuncio {
+            background-color: #e9c46a;
+            padding: 15px;
+            border-radius: 8px;
+            display: none;
+            margin-top: 10px;
+        }
+        button {
+            background-color: #2a9d8f;
+            border: none;
+            padding: 10px 15px;
+            color: #fff;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #21867a;
+        }
+        footer {
+            background-color: #264653;
+            padding: 20px;
+            text-align: center;
+            color: #fff;
+            margin-top: auto; /* cola o footer ao fundo */
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Bem-vindo ao Mundo dos Cachorros!</h1>
+    <p>Informação, curiosidades e carinho pelos nossos melhores amigos.</p>
+</header>
+
+<main>
+    <h2>Sobre os Cachorros</h2>
+    <p>Os cachorros são animais leais e excelentes companheiros. Cada raça possui características únicas.</p>
+
+    <button onclick="document.getElementById('anuncio').style.display='block'">
+        Abrir Anúncio
+    </button>
+
+    <div id="anuncio">
+        <h3>Anúncio Especial</h3>
+        <p>Adote um cãozinho e mude uma vida!</p>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2025 - Site sobre Cachorros</p>
+</footer>
+
+</body>
+</html>
